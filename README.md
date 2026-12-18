@@ -34,7 +34,7 @@ My work sits between design and development: landing pages, storefronts, and cou
 
 | Area | Tools |
 | --- | --- |
-| Front-End | HTML5 · CSS3 · JavaScript · TypeScript · React · Bootstrap |
+| Front-End | HTML5 · CSS3 · JavaScript · TypeScript · Angular · Bootstrap |
 | Back-End | C# · ASP.NET Core · Entity Framework Core · SQL Server |
 | Tools & Design | Git · GitHub · VS Code · Photoshop · Canva · PowerPoint |
 
