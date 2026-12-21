@@ -1,70 +1,80 @@
-<p align="center">
-  <img src="banner.png" alt="Zeinab Abu Twyla — Front-End Developer, Full-Stack .NET" width="100%" />
-</p>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C850C0,100:4158D0&height=230&section=header&text=Zaynab%20AbouTwylah&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20.NET%20Developer&descSize=22&descAlignY=58" width="100%" alt="Zaynab AbouTwylah — Full Stack .NET Developer">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=C850C0&center=true&vCenter=true&width=680&lines=I+design+the+idea%2C+and+develop+its+experience.;Arabic-first+interfaces+with+a+personality.;HTML+%C2%B7+CSS+%C2%B7+JavaScript+%C2%B7+TypeScript+%C2%B7+.NET;Open+source+contributor+in+the+making." alt="Typing intro">
+[!Portfolio](https://zeinababoutwyla.github.io/Zaynab-AbouTwylah/)
+[!LinkedIn](https://www.linkedin.com/in/zaynab-aboutwylah-b71a79314)
+[!Nafezly](https://nafezly.com/u/zeinababoutwyla)
+!Profile views
+</div>
 
-<p align="center">
-  I build clean, responsive web interfaces — with a special focus on Arabic (RTL) experiences<br />
-  that feel designed, not translated.
-</p>
-
-<p align="center">
-  <a href="https://zeinababoutwyla.github.io/Zaynab-AbouTwylah/"><strong>Portfolio</strong></a>
-  ·
-  <a href="https://www.linkedin.com/in/zaynab-aboutwylah-b71a79314">LinkedIn</a>
-  ·
-  <a href="https://nafezly.com/u/zeinababoutwyla">Nafezly</a>
-</p>
-
----
-
-### About me
-
-I'm **Zeinab Abu Twyla**, a final-year Computer Science student at Assiut University, Egypt, and a graduate of the **Digital Egypt Pioneers Program (DEPI)** — Full Stack .NET Web Developer track.
-
-My work sits between design and development: landing pages, storefronts, and course platforms built with semantic HTML, modern CSS, and vanilla JavaScript, backed by a growing .NET foundation in C#, ASP.NET Core, and SQL Server. I also design presentations and social media visuals, which is why my interfaces tend to care as much about hierarchy and typography as about code.
-
-### What I build
-
-- **Landing pages & brand sites** — bilingual Arabic/English, fully responsive, with a distinct identity per project
-- **Storefronts & booking sites** — product browsing, detailed product pages, carts, and search flows
-- **Learning platforms** — learning paths, sequential lessons, and progress tracking
-- **Presentations & social design** — PowerPoint, Canva, and Photoshop
-
-### Tech stack
-
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-1B323B?style=flat-square&logo=html5&logoColor=C97B5A" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1B323B?style=flat-square&logo=css3&logoColor=7AA7C7" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-1B323B?style=flat-square&logo=javascript&logoColor=CBB26A" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-1B323B?style=flat-square&logo=typescript&logoColor=7D9FC4" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-1B323B?style=flat-square&logo=react&logoColor=8FC3CF" alt="React" />
-  <img src="https://img.shields.io/badge/Bootstrap-1B323B?style=flat-square&logo=bootstrap&logoColor=9A8FC7" alt="Bootstrap" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/C%23-1B323B?style=flat-square&logo=csharp&logoColor=9A8FC7" alt="C#" />
-  <img src="https://img.shields.io/badge/ASP.NET%20Core-1B323B?style=flat-square&logo=dotnet&logoColor=9A8FC7" alt="ASP.NET Core" />
-  <img src="https://img.shields.io/badge/SQL%20Server-1B323B?style=flat-square&logo=microsoftsqlserver&logoColor=7FB3A8" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/Git-1B323B?style=flat-square&logo=git&logoColor=C97B5A" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-1B323B?style=flat-square&logo=github&logoColor=E6EEEE" alt="GitHub" />
-</p>
-
-<p align="center"><sub>Also: Entity Framework Core · VS Code · Photoshop · Canva · PowerPoint</sub></p>
-
-### Featured projects
-
-| Project | What it is | Links |
-| --- | --- | --- |
-| **Personal Portfolio** | My portfolio site — featured work, experience and certificates, and a downloadable CV | [Live](https://zeinababoutwyla.github.io/Zaynab-AbouTwylah/) · [Code](https://github.com/ZeinabAbouTwyla/Zaynab-AbouTwylah) |
-| **Satr — سطر** | Programming-learning platform with learning paths, sequential lessons, and progress tracking, built with the YouTube API | [Live](https://zeinababoutwyla.github.io/Satr/) · [Code](https://github.com/ZeinabAbouTwyla/Satr) |
-| **Khuzana — خُزانة** | Women's fashion store with categories, lookbook, product pages, and a working cart | [Live](https://zeinababoutwyla.github.io/Khuzana/) · [Code](https://github.com/ZeinabAbouTwyla/Khuzana) |
-| **Loqma — لُقمة** | Bilingual sweets shop site (Arabic RTL / English) with an 18-item menu and a build-your-box ordering flow | [Live](https://zeinababoutwyla.github.io/Loqma-site/) · [Code](https://github.com/ZeinabAbouTwyla/Loqma-site) |
-| **PULP** | Juice & fizz bar concept with an interactive menu, cart, and WhatsApp ordering | [Live](https://zeinababoutwyla.github.io/pulp-juice-bar/) · [Code](https://github.com/ZeinabAbouTwyla/pulp-juice-bar) |
-| **Salma Anwar — Graphic Design Portfolio** | Arabic RTL portfolio for a graphic designer, showcasing visual identity, posters, editorial, and packaging design | [Live](https://zeinababoutwyla.github.io/Protfolio-Graphic-designer-/) · [Code](https://github.com/ZeinabAbouTwyla/Protfolio-Graphic-designer-) |
-
-| **Currently** — Deepening JavaScript, on the road to TypeScript and Angular · Building full-stack skills with ASP.NET Core · Starting to contribute to open source, beginning with documentation |
-| --- |
-
----
-
-<p align="center"><em>أصمّم الفكرة. وأطوّر تجربتها.</em></p>
+About Me
+I'm a fourth-year Computer Science student at Assiut University and a Full Stack .NET developer trained through Egypt's Digital Egypt Pioneers program (DEPI). I build responsive, Arabic-first web experiences — landing pages, digital menus, online stores, and portfolio sites — with clean RTL layouts, real photography, and interfaces that feel designed, not templated.
+Currently learning: TypeScript, then Angular, on the road to ASP.NET Core full-stack
+Contributing to open source, starting with documentation improvements
+I care about honest implementation: no fake buttons, no forms pretending to work
+Front-End   HTML · CSS · JavaScript · TypeScript · React · Angular
+Back-End    C# · ASP.NET Core · SQL Server
+Design      Photoshop · Canva · Presentations · Social media design
+Featured Work
+<table>
+  <tr>
+    <td width="50%">
+      <img src="https://zeinababoutwyla.github.io/Zaynab-AbouTwylah/assets/projects/shots/rewaq-1-desk.jpg" alt="Rewaq café digital menu" width="100%">
+      <h3 align="center">Rewaq — Café Digital Menu</h3>
+      <p align="center">Arabic RTL menu, 16 items, dark mode, mobile-first.<br>
+      <a href="https://zeinababoutwyla.github.io/rewaq-cafe-menu/"><b>Live demo</b></a> · <a href="https://github.com/ZeinabAbouTwyla/rewaq-cafe-menu">Repository</a></p>
+    </td>
+    <td width="50%">
+      <img src="https://zeinababoutwyla.github.io/Zaynab-AbouTwylah/assets/projects/shots/loqma-1-desk.jpg" alt="Loqma sweets shop" width="100%">
+      <h3 align="center">Loqma — Sweets Shop</h3>
+      <p align="center">Bilingual menu, filters, search, WhatsApp ordering.<br>
+      <a href="https://zeinababoutwyla.github.io/Loqma-site/"><b>Live demo</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="https://zeinababoutwyla.github.io/Zaynab-AbouTwylah/assets/projects/shots/pulp-1-desk.jpg" alt="PULP juice bar" width="100%">
+      <h3 align="center">PULP — Juice Bar</h3>
+      <p align="center">Bold, colorful landing experience for a juice brand.<br>
+      <a href="https://zeinababoutwyla.github.io/pulp-juice-bar/"><b>Live demo</b></a></p>
+    </td>
+    <td width="50%">
+      <img src="https://zeinababoutwyla.github.io/Zaynab-AbouTwylah/assets/projects/shots/wedding-1-desk.jpg" alt="Wedding invitation site" width="100%">
+      <h3 align="center">Wedding Invitation</h3>
+      <p align="center">Envelope intro, music toggle, countdown, RSVP.<br>
+      <a href="https://zeinababoutwyla.github.io/wedding-invitation/"><b>Live demo</b></a></p>
+    </td>
+  </tr>
+</table>
+<div align="center">
+More projects, certificates, and case studies on my portfolio and Nafezly.
+</div>
+Tech Stack
+<div align="center">
+!HTML5
+!CSS3
+!JavaScript
+!TypeScript
+!React
+!Angular
+!C#
+!.NET
+!SQL Server
+!Git
+!Photoshop
+!Canva
+</div>
+GitHub Stats
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=ZeinabAbouTwyla&show_icons=true&hide_border=true&title_color=C850C0&icon_color=4158D0&text_color=555555&bg_color=00000000" alt="GitHub stats" height="165">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZeinabAbouTwyla&layout=compact&hide_border=true&title_color=C850C0&text_color=555555&bg_color=00000000" alt="Top languages" height="165">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ZeinabAbouTwyla&hide_border=true&ring=C850C0&fire=4158D0&currStreakLabel=C850C0&background=00000000" alt="GitHub streak" height="165">
+</div>
+Contact
+<div align="center">
+Portfolio · https://zeinababoutwyla.github.io/Zaynab-AbouTwylah/
+LinkedIn · https://www.linkedin.com/in/zaynab-aboutwylah-b71a79314
+Nafezly · https://nafezly.com/u/zeinababoutwyla
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4158D0,100:C850C0&height=130&section=footer" width="100%" alt="Footer wave">
+Designed and developed by Zaynab AbouTwylah
+</div>
