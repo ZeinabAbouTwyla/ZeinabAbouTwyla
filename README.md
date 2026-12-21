@@ -1,5 +1,6 @@
 <div align="center">
 
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C850C0,100:4158D0&height=240&section=header&text=Zaynab%20AbouTwylah&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20.NET%20Developer%20%C2%B7%20Front-End%20%26%20UI%20Design&descSize=21&descAlignY=56" width="100%" alt="Zaynab AbouTwylah">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=900&color=C850C0&center=true&vCenter=true&width=760&height=45&lines=I+design+the+idea%2C+and+develop+its+experience.;Arabic-first+interfaces+with+a+personality.;Landing+pages+%C2%B7+Digital+menus+%C2%B7+Online+stores;HTML+%C2%B7+CSS+%C2%B7+JavaScript+%C2%B7+TypeScript+%C2%B7+.NET" alt="Typing intro">
@@ -12,6 +13,7 @@
 
 ![Profile views](https://komarev.com/ghpvc/?username=ZeinabAbouTwyla&color=C850C0&style=flat-square&label=Profile+views)
 ![Followers](https://img.shields.io/github/followers/ZeinabAbouTwyla?style=flat-square&color=4158D0&label=Followers)
+
 
 </div>
 
@@ -75,10 +77,12 @@ I'm a **fourth-year Computer Science student at Assiut University**, trained as 
 
 <div align="center">
 
+
 ### More projects, certificates, and case studies
 
 [![Full Portfolio](https://img.shields.io/badge/Full_Portfolio-All_Projects_%26_Certificates-C850C0?style=for-the-badge)](https://zeinababoutwyla.github.io/Zaynab-AbouTwylah/)
 [![Nafezly](https://img.shields.io/badge/Nafezly-13+_Published_Works-4158D0?style=for-the-badge)](https://nafezly.com/u/zeinababoutwyla)
+
 
 </div>
 
@@ -99,6 +103,7 @@ I'm a **fourth-year Computer Science student at Assiut University**, trained as 
 ## Tech Stack
 
 <div align="center">
+
 
 **Front-End**
 
@@ -123,6 +128,7 @@ I'm a **fourth-year Computer Science student at Assiut University**, trained as 
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
 ![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white)
 
+
 </div>
 
 ---
@@ -139,12 +145,14 @@ I'm a **fourth-year Computer Science student at Assiut University**, trained as 
 
 <div align="center">
 
+
 <img src="https://github-readme-stats.vercel.app/api?username=ZeinabAbouTwyla&show_icons=true&hide_border=true&title_color=C850C0&icon_color=4158D0&text_color=555555&bg_color=00000000" alt="GitHub stats" height="170">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZeinabAbouTwyla&layout=compact&hide_border=true&title_color=C850C0&text_color=555555&bg_color=00000000" alt="Top languages" height="170">
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=ZeinabAbouTwyla&hide_border=true&ring=C850C0&fire=4158D0&currStreakLabel=C850C0&background=00000000" alt="GitHub streak" height="170">
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=ZeinabAbouTwyla&hide_border=true&bg_color=00000000&color=C850C0&line=4158D0&point=C850C0&area=true&area_color=C850C0" alt="Contribution activity graph" width="100%">
+
 
 </div>
 
@@ -153,6 +161,7 @@ I'm a **fourth-year Computer Science student at Assiut University**, trained as 
 ## Let's Work Together
 
 <div align="center">
+
 
 ### Have a project in mind? A landing page, a digital menu, or a portfolio that actually looks like you?
 
@@ -163,5 +172,6 @@ I'm a **fourth-year Computer Science student at Assiut University**, trained as 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4158D0,100:C850C0&height=140&section=footer" width="100%" alt="Footer wave">
 
 **Designed and developed by Zaynab AbouTwylah**
+
 
 </div>
