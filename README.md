@@ -169,6 +169,7 @@ I'm a **fourth-year Computer Science student at Assiut University**, trained as 
 [![Nafezly](https://img.shields.io/badge/Hire_Me-Nafezly-4158D0?style=for-the-badge)](https://nafezly.com/u/zeinababoutwyla)
 
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4158D0,100:C850C0&height=140&section=footer" width="100%" alt="Footer wave">
 
 **Designed and developed by Zaynab AbouTwylah**
 
