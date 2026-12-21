@@ -46,31 +46,30 @@ I'm a **fourth-year Computer Science student at Assiut University**, trained as 
 <table>
   <tr>
     <td width="50%">
-      <a href="https://zeinababoutwyla.github.io/rewaq-cafe-menu/"><img src="https://zeinababoutwyla.github.io/Zaynab-AbouTwylah/assets/projects/shots/rewaq-1-desk.jpg" alt="Rewaq café digital menu" width="100%"></a>
-      <h3 align="center">Rewaq — Café Digital Menu</h3>
-      <p align="center">Arabic RTL menu with 16 items in 4 sections, dark mode, and a mobile-first layout with bottom navigation.<br><br>
-      <a href="https://zeinababoutwyla.github.io/rewaq-cafe-menu/"><img src="https://img.shields.io/badge/Live_Demo-Open-C850C0?style=flat-square" alt="Live demo"></a>
-      <a href="https://github.com/ZeinabAbouTwyla/rewaq-cafe-menu"><img src="https://img.shields.io/badge/Repository-View_Code-4158D0?style=flat-square&logo=github&logoColor=white" alt="Repository"></a></p>
+      <a href="https://zeinababoutwyla.github.io/Satr/"><img src="https://zeinababoutwyla.github.io/Zaynab-AbouTwylah/assets/projects/shots/satr-1-desk-en.jpg" alt="Satr programming learning platform" width="100%"></a>
+      <h3 align="center">Satr — Learn to Code, Line by Line</h3>
+      <p align="center">Bilingual programming learning platform with structured tracks in .NET, Java, Node.js and more, plus an in-browser playground.<br><br>
+      <a href="https://zeinababoutwyla.github.io/Satr/"><img src="https://img.shields.io/badge/Live_Demo-Open-C850C0?style=flat-square" alt="Live demo"></a></p>
     </td>
     <td width="50%">
-      <a href="https://zeinababoutwyla.github.io/Loqma-site/"><img src="https://zeinababoutwyla.github.io/Zaynab-AbouTwylah/assets/projects/shots/loqma-1-desk.jpg" alt="Loqma sweets shop" width="100%"></a>
-      <h3 align="center">Loqma — Sweets Shop</h3>
-      <p align="center">Bilingual sweets menu with category filters, search, sorting, and WhatsApp ordering.<br><br>
-      <a href="https://zeinababoutwyla.github.io/Loqma-site/"><img src="https://img.shields.io/badge/Live_Demo-Open-C850C0?style=flat-square" alt="Live demo"></a></p>
+      <a href="https://zeinababoutwyla.github.io/Khuzana/"><img src="https://zeinababoutwyla.github.io/Zaynab-AbouTwylah/assets/projects/shots/khuzana-1-desk-en.jpg" alt="Khuzana womenswear store" width="100%"></a>
+      <h3 align="center">Khuzana — Womenswear Store</h3>
+      <p align="center">Bilingual fashion store with clothing, bags and shoes, lookbook, cart and clear pricing.<br><br>
+      <a href="https://zeinababoutwyla.github.io/Khuzana/"><img src="https://img.shields.io/badge/Live_Demo-Open-C850C0?style=flat-square" alt="Live demo"></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://zeinababoutwyla.github.io/pulp-juice-bar/"><img src="https://zeinababoutwyla.github.io/Zaynab-AbouTwylah/assets/projects/shots/pulp-1-desk.jpg" alt="PULP juice bar" width="100%"></a>
-      <h3 align="center">PULP — Juice Bar</h3>
-      <p align="center">Bold, colorful landing experience built around a juice bar brand identity.<br><br>
-      <a href="https://zeinababoutwyla.github.io/pulp-juice-bar/"><img src="https://img.shields.io/badge/Live_Demo-Open-C850C0?style=flat-square" alt="Live demo"></a></p>
+      <a href="https://zeinababoutwyla.github.io/Manhal/"><img src="https://zeinababoutwyla.github.io/Zaynab-AbouTwylah/assets/projects/shots/manhal-1-desk-en.jpg" alt="Manhal course marketplace" width="100%"></a>
+      <h3 align="center">Manhal — Course Marketplace</h3>
+      <p align="center">Bilingual course marketplace with search, categories and learning paths across seven fields.<br><br>
+      <a href="https://zeinababoutwyla.github.io/Manhal/"><img src="https://img.shields.io/badge/Live_Demo-Open-C850C0?style=flat-square" alt="Live demo"></a></p>
     </td>
     <td width="50%">
-      <a href="https://zeinababoutwyla.github.io/wedding-invitation/"><img src="https://zeinababoutwyla.github.io/Zaynab-AbouTwylah/assets/projects/shots/wedding-1-desk.jpg" alt="Wedding invitation site" width="100%"></a>
-      <h3 align="center">Wedding Invitation</h3>
-      <p align="center">Arabic wedding invitation with envelope intro, music toggle, countdown, and RSVP.<br><br>
-      <a href="https://zeinababoutwyla.github.io/wedding-invitation/"><img src="https://img.shields.io/badge/Live_Demo-Open-C850C0?style=flat-square" alt="Live demo"></a></p>
+      <a href="https://zeinababoutwyla.github.io/Zaynab-AbouTwylah/"><img src="https://zeinababoutwyla.github.io/Zaynab-AbouTwylah/assets/projects/shots/rooted-1-desk.jpg" alt="Zaynab portfolio projects" width="100%"></a>
+      <h3 align="center">My Portfolio</h3>
+      <p align="center">All projects, certificates, experience and CV in one place, in English and Arabic.<br><br>
+      <a href="https://zeinababoutwyla.github.io/Zaynab-AbouTwylah/"><img src="https://img.shields.io/badge/Live_Demo-Open-C850C0?style=flat-square" alt="Live demo"></a></p>
     </td>
   </tr>
 </table>
@@ -169,7 +168,8 @@ I'm a **fourth-year Computer Science student at Assiut University**, trained as 
 [![Nafezly](https://img.shields.io/badge/Hire_Me-Nafezly-4158D0?style=for-the-badge)](https://nafezly.com/u/zeinababoutwyla)
 
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4158D0,100:C850C0&height=140&section=footer" width="100%" alt="Footer wave">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:4158D0,100:C850C0&amp;height=140&amp;section=footer" width="100%" alt="Footer wave">
 
 **Designed and developed by Zaynab AbouTwylah**
 
